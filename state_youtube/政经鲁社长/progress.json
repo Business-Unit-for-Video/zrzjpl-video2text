@@ -1,11 +1,15 @@
 {
-  "status": "finished",
-  "note": "all items completed",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/5jJEs3LwYbc.%(ext)s', 'https://www.youtube.com/watch?v=5jJEs3LwYbc'])",
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
-  "queue_total": 160,
-  "queue_index": 160,
-  "updated_at": 1796108541,
-  "updated_at_readable": "2026-12-01 07:02:21"
+  "queue_total": 161,
+  "queue_index": 1,
+  "updated_at": 1796119853,
+  "updated_at_readable": "2026-12-01 10:10:53",
+  "current_video_id": "5jJEs3LwYbc",
+  "current_title": "黄乐背后还有哪些男人？黄乐和黄仁勋是如何建立关系的？她真的是间谍吗？康伟的背后还有谁？世纪华通王佶如何抢夺盛大游戏？太子集团在芯片转运中扮演什么角色？｜沈国军｜马云｜康伟｜王佶｜陈志｜胡小伟｜",
+  "current_url": "https://www.youtube.com/watch?v=5jJEs3LwYbc",
+  "current_tab": "videos"
 }
