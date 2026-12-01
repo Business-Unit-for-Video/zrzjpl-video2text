@@ -2,23 +2,17 @@
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
-  "generated_at": "2026-12-01 10:07:20",
+  "generated_at": "2026-12-01 10:16:01",
   "items": [
-    {
-      "id": "5jJEs3LwYbc",
-      "title": "黄乐背后还有哪些男人？黄乐和黄仁勋是如何建立关系的？她真的是间谍吗？康伟的背后还有谁？世纪华通王佶如何抢夺盛大游戏？太子集团在芯片转运中扮演什么角色？｜沈国军｜马云｜康伟｜王佶｜陈志｜胡小伟｜",
-      "url": "https://www.youtube.com/watch?v=5jJEs3LwYbc",
-      "tab": "videos",
-      "duration": null,
-      "availability": null
-    },
     {
       "id": "zmxgkCHgVxQ",
       "title": "习近平为何对陈吉宁失望？陈吉宁和龚正的权力之争；陈吉宁和北京公共情妇的关系；陈吉宁背后的上海政治骗子案件；陈太太的商界往事；陈希和清华派系的衰落；陈的道路错在了哪里？| 陈吉宁落马",
       "url": "https://www.youtube.com/watch?v=zmxgkCHgVxQ",
       "tab": "videos",
       "duration": 2062,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "Ia1TyVLwixc",
@@ -26,7 +20,9 @@
       "url": "https://www.youtube.com/watch?v=Ia1TyVLwixc",
       "tab": "videos",
       "duration": 2453,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9ap0f_ZXzLQ",
@@ -34,7 +30,9 @@
       "url": "https://www.youtube.com/watch?v=9ap0f_ZXzLQ",
       "tab": "videos",
       "duration": 1680,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "TLt6dW8O7vA",
@@ -42,7 +40,9 @@
       "url": "https://www.youtube.com/watch?v=TLt6dW8O7vA",
       "tab": "videos",
       "duration": 1660,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "EDqpvLvorfE",
@@ -50,7 +50,9 @@
       "url": "https://www.youtube.com/watch?v=EDqpvLvorfE",
       "tab": "videos",
       "duration": 1980,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "RKNhXBuhwnY",
@@ -58,7 +60,9 @@
       "url": "https://www.youtube.com/watch?v=RKNhXBuhwnY",
       "tab": "videos",
       "duration": 2660,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "6fGPSFu_AAQ",
@@ -66,7 +70,9 @@
       "url": "https://www.youtube.com/watch?v=6fGPSFu_AAQ",
       "tab": "videos",
       "duration": 2313,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "8tMp5d-g1DQ",
@@ -74,7 +80,9 @@
       "url": "https://www.youtube.com/watch?v=8tMp5d-g1DQ",
       "tab": "videos",
       "duration": 2323,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "iC8a1SW78PE",
@@ -82,7 +90,9 @@
       "url": "https://www.youtube.com/watch?v=iC8a1SW78PE",
       "tab": "videos",
       "duration": 1665,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "VceCsZGGcdk",
@@ -90,7 +100,9 @@
       "url": "https://www.youtube.com/watch?v=VceCsZGGcdk",
       "tab": "videos",
       "duration": 2859,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "iZiWz32cFnc",
@@ -98,7 +110,9 @@
       "url": "https://www.youtube.com/watch?v=iZiWz32cFnc",
       "tab": "videos",
       "duration": 3264,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "hMuAc7-TZW8",
@@ -106,7 +120,9 @@
       "url": "https://www.youtube.com/watch?v=hMuAc7-TZW8",
       "tab": "videos",
       "duration": 2216,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "qn3WaT0wITs",
@@ -114,7 +130,9 @@
       "url": "https://www.youtube.com/watch?v=qn3WaT0wITs",
       "tab": "videos",
       "duration": 2539,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "IdiTl1l-RqM",
@@ -122,7 +140,9 @@
       "url": "https://www.youtube.com/watch?v=IdiTl1l-RqM",
       "tab": "videos",
       "duration": 3052,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "2JV1klyRRBw",
@@ -130,7 +150,9 @@
       "url": "https://www.youtube.com/watch?v=2JV1klyRRBw",
       "tab": "videos",
       "duration": 1947,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "KCq9pC8Iisg",
@@ -138,7 +160,9 @@
       "url": "https://www.youtube.com/watch?v=KCq9pC8Iisg",
       "tab": "videos",
       "duration": 1683,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "eqaxMaNZjxo",
@@ -146,7 +170,9 @@
       "url": "https://www.youtube.com/watch?v=eqaxMaNZjxo",
       "tab": "videos",
       "duration": 1266,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "eWqI-GOLEfw",
@@ -154,7 +180,9 @@
       "url": "https://www.youtube.com/watch?v=eWqI-GOLEfw",
       "tab": "videos",
       "duration": 2325,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "O6lNAnKuwo8",
@@ -162,7 +190,9 @@
       "url": "https://www.youtube.com/watch?v=O6lNAnKuwo8",
       "tab": "videos",
       "duration": 1836,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "XHq_a_IycNA",
@@ -170,7 +200,9 @@
       "url": "https://www.youtube.com/watch?v=XHq_a_IycNA",
       "tab": "videos",
       "duration": 2416,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9ey9p8xM-LM",
@@ -178,7 +210,9 @@
       "url": "https://www.youtube.com/watch?v=9ey9p8xM-LM",
       "tab": "videos",
       "duration": 2320,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "rd-oTL3PlKc",
@@ -186,7 +220,9 @@
       "url": "https://www.youtube.com/watch?v=rd-oTL3PlKc",
       "tab": "videos",
       "duration": 1854,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9I7sZkH521c",
@@ -194,7 +230,9 @@
       "url": "https://www.youtube.com/watch?v=9I7sZkH521c",
       "tab": "videos",
       "duration": 1976,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "m6_19-gMuwk",
@@ -202,7 +240,9 @@
       "url": "https://www.youtube.com/watch?v=m6_19-gMuwk",
       "tab": "videos",
       "duration": 1968,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "BzkIfHAFXSo",
@@ -210,7 +250,9 @@
       "url": "https://www.youtube.com/watch?v=BzkIfHAFXSo",
       "tab": "videos",
       "duration": 2055,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "IburALrzFpw",
@@ -218,7 +260,9 @@
       "url": "https://www.youtube.com/watch?v=IburALrzFpw",
       "tab": "videos",
       "duration": 3027,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "bDFiScvyhaA",
@@ -226,7 +270,9 @@
       "url": "https://www.youtube.com/watch?v=bDFiScvyhaA",
       "tab": "videos",
       "duration": 1796,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "cukYFgZOzSY",
@@ -234,7 +280,9 @@
       "url": "https://www.youtube.com/watch?v=cukYFgZOzSY",
       "tab": "videos",
       "duration": 1294,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "sGbFr4AcT6c",
@@ -242,7 +290,9 @@
       "url": "https://www.youtube.com/watch?v=sGbFr4AcT6c",
       "tab": "videos",
       "duration": 2057,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "42HigBCS51E",
@@ -250,7 +300,9 @@
       "url": "https://www.youtube.com/watch?v=42HigBCS51E",
       "tab": "videos",
       "duration": 1518,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "6aB1J_Kt7-8",
@@ -258,7 +310,9 @@
       "url": "https://www.youtube.com/watch?v=6aB1J_Kt7-8",
       "tab": "videos",
       "duration": 1203,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "h7fNAHlLPiQ",
@@ -266,7 +320,9 @@
       "url": "https://www.youtube.com/watch?v=h7fNAHlLPiQ",
       "tab": "videos",
       "duration": 2799,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "g2Xkh2VMMp8",
@@ -274,7 +330,9 @@
       "url": "https://www.youtube.com/watch?v=g2Xkh2VMMp8",
       "tab": "videos",
       "duration": 1117,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "ntUlMBW-ZI8",
@@ -282,7 +340,9 @@
       "url": "https://www.youtube.com/watch?v=ntUlMBW-ZI8",
       "tab": "videos",
       "duration": 1645,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "vhcBURJpspc",
@@ -290,7 +350,9 @@
       "url": "https://www.youtube.com/watch?v=vhcBURJpspc",
       "tab": "videos",
       "duration": 1972,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "e0wfffamSw0",
@@ -298,7 +360,9 @@
       "url": "https://www.youtube.com/watch?v=e0wfffamSw0",
       "tab": "videos",
       "duration": 1581,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "o1tX8_MS7uM",
@@ -306,7 +370,9 @@
       "url": "https://www.youtube.com/watch?v=o1tX8_MS7uM",
       "tab": "videos",
       "duration": 1144,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "RxUAgLkqraM",
@@ -314,7 +380,9 @@
       "url": "https://www.youtube.com/watch?v=RxUAgLkqraM",
       "tab": "videos",
       "duration": 1253,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "jt-jNF37f8o",
@@ -322,7 +390,9 @@
       "url": "https://www.youtube.com/watch?v=jt-jNF37f8o",
       "tab": "videos",
       "duration": 1815,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "r9GsSw_nOwM",
@@ -330,7 +400,9 @@
       "url": "https://www.youtube.com/watch?v=r9GsSw_nOwM",
       "tab": "videos",
       "duration": 1869,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "THTmYGlpIAI",
@@ -338,7 +410,9 @@
       "url": "https://www.youtube.com/watch?v=THTmYGlpIAI",
       "tab": "videos",
       "duration": 1247,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "Cxn2Jxv6pt8",
@@ -346,7 +420,9 @@
       "url": "https://www.youtube.com/watch?v=Cxn2Jxv6pt8",
       "tab": "videos",
       "duration": 1221,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9q9O9PWdaEk",
@@ -354,7 +430,9 @@
       "url": "https://www.youtube.com/watch?v=9q9O9PWdaEk",
       "tab": "videos",
       "duration": 1288,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "NlpPCYF1n1Y",
@@ -362,7 +440,9 @@
       "url": "https://www.youtube.com/watch?v=NlpPCYF1n1Y",
       "tab": "videos",
       "duration": 2384,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "zNjsWwyCEwM",
@@ -370,7 +450,9 @@
       "url": "https://www.youtube.com/watch?v=zNjsWwyCEwM",
       "tab": "videos",
       "duration": 1728,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "bYK6yhG7L7M",
@@ -378,7 +460,9 @@
       "url": "https://www.youtube.com/watch?v=bYK6yhG7L7M",
       "tab": "videos",
       "duration": 1653,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "_4ptyCsKrrs",
@@ -386,7 +470,9 @@
       "url": "https://www.youtube.com/watch?v=_4ptyCsKrrs",
       "tab": "videos",
       "duration": 1662,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "sEPlP-whDFM",
@@ -394,7 +480,9 @@
       "url": "https://www.youtube.com/watch?v=sEPlP-whDFM",
       "tab": "videos",
       "duration": 1943,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "z5VepflBTPg",
@@ -402,7 +490,9 @@
       "url": "https://www.youtube.com/watch?v=z5VepflBTPg",
       "tab": "videos",
       "duration": 1163,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "71wYwZshOsA",
@@ -410,7 +500,9 @@
       "url": "https://www.youtube.com/watch?v=71wYwZshOsA",
       "tab": "videos",
       "duration": 1504,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "-1dmpwToyIM",
@@ -418,7 +510,9 @@
       "url": "https://www.youtube.com/watch?v=-1dmpwToyIM",
       "tab": "videos",
       "duration": 1793,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "SG-CtCy4hb8",
@@ -426,7 +520,9 @@
       "url": "https://www.youtube.com/watch?v=SG-CtCy4hb8",
       "tab": "videos",
       "duration": 1613,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "YWsPTr7iaG4",
@@ -434,7 +530,9 @@
       "url": "https://www.youtube.com/watch?v=YWsPTr7iaG4",
       "tab": "videos",
       "duration": 1821,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "bIa3xYVFC0I",
@@ -442,7 +540,9 @@
       "url": "https://www.youtube.com/watch?v=bIa3xYVFC0I",
       "tab": "videos",
       "duration": 1679,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "vzCSz8Xdx2U",
@@ -450,7 +550,9 @@
       "url": "https://www.youtube.com/watch?v=vzCSz8Xdx2U",
       "tab": "videos",
       "duration": 2062,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "O4Q9wiu9bRc",
@@ -458,7 +560,9 @@
       "url": "https://www.youtube.com/watch?v=O4Q9wiu9bRc",
       "tab": "videos",
       "duration": 2060,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "R3F6NB7telI",
@@ -466,7 +570,9 @@
       "url": "https://www.youtube.com/watch?v=R3F6NB7telI",
       "tab": "videos",
       "duration": 1261,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "AFaqONILXgk",
@@ -474,7 +580,9 @@
       "url": "https://www.youtube.com/watch?v=AFaqONILXgk",
       "tab": "videos",
       "duration": 1940,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "jUO6Mcp9KYw",
@@ -482,7 +590,9 @@
       "url": "https://www.youtube.com/watch?v=jUO6Mcp9KYw",
       "tab": "videos",
       "duration": 1897,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9fzO_w2JvuE",
@@ -490,7 +600,9 @@
       "url": "https://www.youtube.com/watch?v=9fzO_w2JvuE",
       "tab": "videos",
       "duration": 1499,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "I31WsmNaJdw",
@@ -498,7 +610,9 @@
       "url": "https://www.youtube.com/watch?v=I31WsmNaJdw",
       "tab": "videos",
       "duration": 1404,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "8mtRqJba670",
@@ -506,7 +620,9 @@
       "url": "https://www.youtube.com/watch?v=8mtRqJba670",
       "tab": "videos",
       "duration": 1244,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "FUWHFn-zvrg",
@@ -514,7 +630,9 @@
       "url": "https://www.youtube.com/watch?v=FUWHFn-zvrg",
       "tab": "videos",
       "duration": 1469,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "UG2zEyirhcs",
@@ -522,7 +640,9 @@
       "url": "https://www.youtube.com/watch?v=UG2zEyirhcs",
       "tab": "videos",
       "duration": 585,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "FjaHaL_quFU",
@@ -530,7 +650,9 @@
       "url": "https://www.youtube.com/watch?v=FjaHaL_quFU",
       "tab": "videos",
       "duration": 1553,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "GtzsCmJmIcc",
@@ -538,7 +660,9 @@
       "url": "https://www.youtube.com/watch?v=GtzsCmJmIcc",
       "tab": "videos",
       "duration": 895,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "9kYHLcZNiNM",
@@ -546,7 +670,9 @@
       "url": "https://www.youtube.com/watch?v=9kYHLcZNiNM",
       "tab": "videos",
       "duration": 1409,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "PxrlWUTsJ7o",
@@ -554,7 +680,9 @@
       "url": "https://www.youtube.com/watch?v=PxrlWUTsJ7o",
       "tab": "videos",
       "duration": 1390,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "t9D4fteaRB8",
@@ -562,7 +690,9 @@
       "url": "https://www.youtube.com/watch?v=t9D4fteaRB8",
       "tab": "videos",
       "duration": 1717,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "htH7elOxuQY",
@@ -570,7 +700,9 @@
       "url": "https://www.youtube.com/watch?v=htH7elOxuQY",
       "tab": "videos",
       "duration": 1408,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "_gBWZ4rVQOk",
@@ -578,7 +710,9 @@
       "url": "https://www.youtube.com/watch?v=_gBWZ4rVQOk",
       "tab": "videos",
       "duration": 1522,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "Id7BpWuO3EU",
@@ -586,7 +720,9 @@
       "url": "https://www.youtube.com/watch?v=Id7BpWuO3EU",
       "tab": "videos",
       "duration": 1495,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "usRDsxDAy54",
@@ -594,7 +730,9 @@
       "url": "https://www.youtube.com/watch?v=usRDsxDAy54",
       "tab": "videos",
       "duration": 1216,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "QIgqP0mvzzg",
@@ -602,7 +740,9 @@
       "url": "https://www.youtube.com/watch?v=QIgqP0mvzzg",
       "tab": "videos",
       "duration": 1796,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "8FMO0Nl0hyw",
@@ -610,7 +750,9 @@
       "url": "https://www.youtube.com/watch?v=8FMO0Nl0hyw",
       "tab": "videos",
       "duration": 1027,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "dPtmJdDMlZY",
@@ -618,7 +760,9 @@
       "url": "https://www.youtube.com/watch?v=dPtmJdDMlZY",
       "tab": "videos",
       "duration": 657,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "DHw6amAKxtc",
@@ -626,7 +770,9 @@
       "url": "https://www.youtube.com/watch?v=DHw6amAKxtc",
       "tab": "videos",
       "duration": 1347,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "kPvm1sPV8VY",
@@ -634,7 +780,9 @@
       "url": "https://www.youtube.com/watch?v=kPvm1sPV8VY",
       "tab": "videos",
       "duration": 1022,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "_t8hvkRZvRw",
@@ -642,7 +790,9 @@
       "url": "https://www.youtube.com/watch?v=_t8hvkRZvRw",
       "tab": "videos",
       "duration": 1350,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "VjxvgGOgvxc",
@@ -650,7 +800,9 @@
       "url": "https://www.youtube.com/watch?v=VjxvgGOgvxc",
       "tab": "videos",
       "duration": 1645,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "gO9PTxCcPkE",
@@ -658,7 +810,9 @@
       "url": "https://www.youtube.com/watch?v=gO9PTxCcPkE",
       "tab": "videos",
       "duration": 1650,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "l397t2wR8Lc",
@@ -666,7 +820,9 @@
       "url": "https://www.youtube.com/watch?v=l397t2wR8Lc",
       "tab": "videos",
       "duration": 1141,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "YKXvrIxWrn0",
@@ -674,7 +830,9 @@
       "url": "https://www.youtube.com/watch?v=YKXvrIxWrn0",
       "tab": "videos",
       "duration": 1471,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "KOt50ApEfiM",
@@ -682,7 +840,9 @@
       "url": "https://www.youtube.com/watch?v=KOt50ApEfiM",
       "tab": "videos",
       "duration": 924,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "XMI3c-NdrUs",
@@ -690,7 +850,9 @@
       "url": "https://www.youtube.com/watch?v=XMI3c-NdrUs",
       "tab": "videos",
       "duration": 1233,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "ELv54KbR0W0",
@@ -698,7 +860,9 @@
       "url": "https://www.youtube.com/watch?v=ELv54KbR0W0",
       "tab": "videos",
       "duration": 1452,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "2WeyhEvfukA",
@@ -706,7 +870,9 @@
       "url": "https://www.youtube.com/watch?v=2WeyhEvfukA",
       "tab": "videos",
       "duration": 1980,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "W7rg8YU7tdk",
@@ -714,7 +880,9 @@
       "url": "https://www.youtube.com/watch?v=W7rg8YU7tdk",
       "tab": "videos",
       "duration": 2389,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "tOkV7PpCDAk",
@@ -722,7 +890,9 @@
       "url": "https://www.youtube.com/watch?v=tOkV7PpCDAk",
       "tab": "videos",
       "duration": 1930,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "V6arqLM-9UQ",
@@ -730,7 +900,9 @@
       "url": "https://www.youtube.com/watch?v=V6arqLM-9UQ",
       "tab": "videos",
       "duration": 883,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "t1z7O7wd2bk",
@@ -738,7 +910,9 @@
       "url": "https://www.youtube.com/watch?v=t1z7O7wd2bk",
       "tab": "videos",
       "duration": 1444,
-      "availability": null
+      "availability": null,
+      "live_status": null,
+      "release_timestamp": null
     },
     {
       "id": "isSnTlh3GDg",
@@ -746,7 +920,9 @@
       "url": "https://www.youtube.com/watch?v=isSnTlh3GDg",
       "tab": "streams",
       "duration": 7256,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "qD81wCBQqGE",
@@ -754,7 +930,9 @@
       "url": "https://www.youtube.com/watch?v=qD81wCBQqGE",
       "tab": "streams",
       "duration": 7528,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "9OqbC9xOdQw",
@@ -762,7 +940,9 @@
       "url": "https://www.youtube.com/watch?v=9OqbC9xOdQw",
       "tab": "streams",
       "duration": 7380,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "m-6IdPdsf7g",
@@ -770,7 +950,9 @@
       "url": "https://www.youtube.com/watch?v=m-6IdPdsf7g",
       "tab": "streams",
       "duration": 7256,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "J_MCZ_BaNDc",
@@ -778,7 +960,9 @@
       "url": "https://www.youtube.com/watch?v=J_MCZ_BaNDc",
       "tab": "streams",
       "duration": 6080,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "BibMdcw1K5o",
@@ -786,7 +970,9 @@
       "url": "https://www.youtube.com/watch?v=BibMdcw1K5o",
       "tab": "streams",
       "duration": 7164,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "ybceN37NaLs",
@@ -794,7 +980,9 @@
       "url": "https://www.youtube.com/watch?v=ybceN37NaLs",
       "tab": "streams",
       "duration": 7891,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "sd4nV8C_-vI",
@@ -802,7 +990,9 @@
       "url": "https://www.youtube.com/watch?v=sd4nV8C_-vI",
       "tab": "streams",
       "duration": 5591,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Gz3fyayqv1c",
@@ -810,7 +1000,9 @@
       "url": "https://www.youtube.com/watch?v=Gz3fyayqv1c",
       "tab": "streams",
       "duration": 6536,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "c605DP_bjK0",
@@ -818,7 +1010,9 @@
       "url": "https://www.youtube.com/watch?v=c605DP_bjK0",
       "tab": "streams",
       "duration": 8396,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "9wjYnugFlfs",
@@ -826,7 +1020,9 @@
       "url": "https://www.youtube.com/watch?v=9wjYnugFlfs",
       "tab": "streams",
       "duration": 7625,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "PFCtM1Klyis",
@@ -834,7 +1030,9 @@
       "url": "https://www.youtube.com/watch?v=PFCtM1Klyis",
       "tab": "streams",
       "duration": 7735,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "lp6e67YhF5w",
@@ -842,7 +1040,9 @@
       "url": "https://www.youtube.com/watch?v=lp6e67YhF5w",
       "tab": "streams",
       "duration": 8101,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "eIXIxpMc_Oo",
@@ -850,7 +1050,9 @@
       "url": "https://www.youtube.com/watch?v=eIXIxpMc_Oo",
       "tab": "streams",
       "duration": 7605,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "XlB138G9fwU",
@@ -858,7 +1060,9 @@
       "url": "https://www.youtube.com/watch?v=XlB138G9fwU",
       "tab": "streams",
       "duration": 10266,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "u9JzDfnWcFo",
@@ -866,7 +1070,9 @@
       "url": "https://www.youtube.com/watch?v=u9JzDfnWcFo",
       "tab": "streams",
       "duration": 6866,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "zolZ0Tk9WG0",
@@ -874,7 +1080,9 @@
       "url": "https://www.youtube.com/watch?v=zolZ0Tk9WG0",
       "tab": "streams",
       "duration": 8990,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "FdwgYLkTOQw",
@@ -882,7 +1090,9 @@
       "url": "https://www.youtube.com/watch?v=FdwgYLkTOQw",
       "tab": "streams",
       "duration": 8114,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Vez58VaPvlQ",
@@ -890,7 +1100,9 @@
       "url": "https://www.youtube.com/watch?v=Vez58VaPvlQ",
       "tab": "streams",
       "duration": 4891,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "C6RtjP4ilL0",
@@ -898,7 +1110,9 @@
       "url": "https://www.youtube.com/watch?v=C6RtjP4ilL0",
       "tab": "streams",
       "duration": 11055,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "_GRNvZA3P4Q",
@@ -906,7 +1120,9 @@
       "url": "https://www.youtube.com/watch?v=_GRNvZA3P4Q",
       "tab": "streams",
       "duration": 7808,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Ge39Ac8pTh8",
@@ -914,7 +1130,9 @@
       "url": "https://www.youtube.com/watch?v=Ge39Ac8pTh8",
       "tab": "streams",
       "duration": 8148,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "ft5OLLFTCB0",
@@ -922,7 +1140,9 @@
       "url": "https://www.youtube.com/watch?v=ft5OLLFTCB0",
       "tab": "streams",
       "duration": 7907,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "nuQFIzHmXkY",
@@ -930,7 +1150,9 @@
       "url": "https://www.youtube.com/watch?v=nuQFIzHmXkY",
       "tab": "streams",
       "duration": 5088,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "86Woq5b6UnM",
@@ -938,7 +1160,9 @@
       "url": "https://www.youtube.com/watch?v=86Woq5b6UnM",
       "tab": "streams",
       "duration": 7653,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "89sFrXKRBg4",
@@ -946,7 +1170,9 @@
       "url": "https://www.youtube.com/watch?v=89sFrXKRBg4",
       "tab": "streams",
       "duration": 6207,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "EJ5h12dLoC0",
@@ -954,7 +1180,9 @@
       "url": "https://www.youtube.com/watch?v=EJ5h12dLoC0",
       "tab": "streams",
       "duration": 6058,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "FDouctOHyAc",
@@ -962,7 +1190,9 @@
       "url": "https://www.youtube.com/watch?v=FDouctOHyAc",
       "tab": "streams",
       "duration": 5917,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "ecLW8QLaBus",
@@ -970,7 +1200,9 @@
       "url": "https://www.youtube.com/watch?v=ecLW8QLaBus",
       "tab": "streams",
       "duration": 6920,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "l-sOATAJhwM",
@@ -978,7 +1210,9 @@
       "url": "https://www.youtube.com/watch?v=l-sOATAJhwM",
       "tab": "streams",
       "duration": 6551,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "ks3KXOhthI8",
@@ -986,7 +1220,9 @@
       "url": "https://www.youtube.com/watch?v=ks3KXOhthI8",
       "tab": "streams",
       "duration": 8755,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "coOQgrYqVGk",
@@ -994,7 +1230,9 @@
       "url": "https://www.youtube.com/watch?v=coOQgrYqVGk",
       "tab": "streams",
       "duration": 6141,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "hPDmI7b4iuc",
@@ -1002,7 +1240,9 @@
       "url": "https://www.youtube.com/watch?v=hPDmI7b4iuc",
       "tab": "streams",
       "duration": 7779,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "GGPW-nh7DJo",
@@ -1010,7 +1250,9 @@
       "url": "https://www.youtube.com/watch?v=GGPW-nh7DJo",
       "tab": "streams",
       "duration": 5669,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "H6r5iZPC8Bg",
@@ -1018,7 +1260,9 @@
       "url": "https://www.youtube.com/watch?v=H6r5iZPC8Bg",
       "tab": "streams",
       "duration": 8305,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "iQ086AAtZRY",
@@ -1026,7 +1270,9 @@
       "url": "https://www.youtube.com/watch?v=iQ086AAtZRY",
       "tab": "streams",
       "duration": 7569,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "d5M4KHjLek4",
@@ -1034,7 +1280,9 @@
       "url": "https://www.youtube.com/watch?v=d5M4KHjLek4",
       "tab": "streams",
       "duration": 7648,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "vluLJbjNT3U",
@@ -1042,7 +1290,9 @@
       "url": "https://www.youtube.com/watch?v=vluLJbjNT3U",
       "tab": "streams",
       "duration": 7711,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "sk28rKWKEPA",
@@ -1050,7 +1300,9 @@
       "url": "https://www.youtube.com/watch?v=sk28rKWKEPA",
       "tab": "streams",
       "duration": 7923,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Qdm7U1XUkpA",
@@ -1058,7 +1310,9 @@
       "url": "https://www.youtube.com/watch?v=Qdm7U1XUkpA",
       "tab": "streams",
       "duration": 4334,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "145DtwaSB5w",
@@ -1066,7 +1320,9 @@
       "url": "https://www.youtube.com/watch?v=145DtwaSB5w",
       "tab": "streams",
       "duration": 6545,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "RNdRQ5DQeCQ",
@@ -1074,7 +1330,9 @@
       "url": "https://www.youtube.com/watch?v=RNdRQ5DQeCQ",
       "tab": "streams",
       "duration": 7417,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "OPOEnhwwRa0",
@@ -1082,7 +1340,9 @@
       "url": "https://www.youtube.com/watch?v=OPOEnhwwRa0",
       "tab": "streams",
       "duration": 5552,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "0cuaOHZNk_8",
@@ -1090,7 +1350,9 @@
       "url": "https://www.youtube.com/watch?v=0cuaOHZNk_8",
       "tab": "streams",
       "duration": 5731,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "tUEpaZ9FnQ0",
@@ -1098,7 +1360,9 @@
       "url": "https://www.youtube.com/watch?v=tUEpaZ9FnQ0",
       "tab": "streams",
       "duration": 7703,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "akI9KzCNWP4",
@@ -1106,7 +1370,9 @@
       "url": "https://www.youtube.com/watch?v=akI9KzCNWP4",
       "tab": "streams",
       "duration": 5443,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "wERu_gnUhxg",
@@ -1114,7 +1380,9 @@
       "url": "https://www.youtube.com/watch?v=wERu_gnUhxg",
       "tab": "streams",
       "duration": 6158,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "CdaMD0nU2_c",
@@ -1122,7 +1390,9 @@
       "url": "https://www.youtube.com/watch?v=CdaMD0nU2_c",
       "tab": "streams",
       "duration": 5456,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "AysquaFJHrk",
@@ -1130,7 +1400,9 @@
       "url": "https://www.youtube.com/watch?v=AysquaFJHrk",
       "tab": "streams",
       "duration": 7596,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "fPyJLZJsLR0",
@@ -1138,7 +1410,9 @@
       "url": "https://www.youtube.com/watch?v=fPyJLZJsLR0",
       "tab": "streams",
       "duration": 6479,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "gGVxJ6dLQvM",
@@ -1146,7 +1420,9 @@
       "url": "https://www.youtube.com/watch?v=gGVxJ6dLQvM",
       "tab": "streams",
       "duration": 2679,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "_yqHs4tMv1s",
@@ -1154,7 +1430,9 @@
       "url": "https://www.youtube.com/watch?v=_yqHs4tMv1s",
       "tab": "streams",
       "duration": 6132,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "b64ekVis8ZE",
@@ -1162,7 +1440,9 @@
       "url": "https://www.youtube.com/watch?v=b64ekVis8ZE",
       "tab": "streams",
       "duration": 5526,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "B7bV6Zol2gk",
@@ -1170,7 +1450,9 @@
       "url": "https://www.youtube.com/watch?v=B7bV6Zol2gk",
       "tab": "streams",
       "duration": 6311,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Dcf_ZLAMaRA",
@@ -1178,7 +1460,9 @@
       "url": "https://www.youtube.com/watch?v=Dcf_ZLAMaRA",
       "tab": "streams",
       "duration": 4128,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "i12R0amAZYU",
@@ -1186,7 +1470,9 @@
       "url": "https://www.youtube.com/watch?v=i12R0amAZYU",
       "tab": "streams",
       "duration": 6481,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "f9D6iTuiMXo",
@@ -1194,7 +1480,9 @@
       "url": "https://www.youtube.com/watch?v=f9D6iTuiMXo",
       "tab": "streams",
       "duration": 5225,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "gwcZGl7W6S8",
@@ -1202,7 +1490,9 @@
       "url": "https://www.youtube.com/watch?v=gwcZGl7W6S8",
       "tab": "streams",
       "duration": 6147,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "IuO2PwHpYjY",
@@ -1210,7 +1500,9 @@
       "url": "https://www.youtube.com/watch?v=IuO2PwHpYjY",
       "tab": "streams",
       "duration": 6249,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "MNqEMBsedZU",
@@ -1218,7 +1510,9 @@
       "url": "https://www.youtube.com/watch?v=MNqEMBsedZU",
       "tab": "streams",
       "duration": 6529,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Ooc5AF212dU",
@@ -1226,7 +1520,9 @@
       "url": "https://www.youtube.com/watch?v=Ooc5AF212dU",
       "tab": "streams",
       "duration": 5731,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "uSRdgJjXXJU",
@@ -1234,7 +1530,9 @@
       "url": "https://www.youtube.com/watch?v=uSRdgJjXXJU",
       "tab": "streams",
       "duration": 4554,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "iV3zJuuym1c",
@@ -1242,7 +1540,9 @@
       "url": "https://www.youtube.com/watch?v=iV3zJuuym1c",
       "tab": "streams",
       "duration": 7352,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "FT1eXN7h7Ig",
@@ -1250,7 +1550,9 @@
       "url": "https://www.youtube.com/watch?v=FT1eXN7h7Ig",
       "tab": "streams",
       "duration": 4666,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "pdG5vVWSFQ8",
@@ -1258,7 +1560,9 @@
       "url": "https://www.youtube.com/watch?v=pdG5vVWSFQ8",
       "tab": "streams",
       "duration": 6500,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "PK89GyKdG48",
@@ -1266,7 +1570,9 @@
       "url": "https://www.youtube.com/watch?v=PK89GyKdG48",
       "tab": "streams",
       "duration": 8275,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "DvCswvQwhj0",
@@ -1274,7 +1580,9 @@
       "url": "https://www.youtube.com/watch?v=DvCswvQwhj0",
       "tab": "streams",
       "duration": 7751,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "Dn6T0bf44Sw",
@@ -1282,7 +1590,9 @@
       "url": "https://www.youtube.com/watch?v=Dn6T0bf44Sw",
       "tab": "streams",
       "duration": 6324,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     },
     {
       "id": "VM-yQVQFi4U",
@@ -1290,7 +1600,9 @@
       "url": "https://www.youtube.com/watch?v=VM-yQVQFi4U",
       "tab": "streams",
       "duration": 8522,
-      "availability": null
+      "availability": null,
+      "live_status": "was_live",
+      "release_timestamp": null
     }
   ]
 }
