@@ -13,7 +13,38 @@ def test_default_channel_is_zrzjpl() -> None:
     assert "政经鲁社长" in workflow
     assert "YOUTUBE_SOURCE_COOKIE_FILE_VIDEO2TEXT" in workflow
     assert "Cookie normalization status" in workflow
-    assert "force_retranscribe=\"false\"" in workflow
+    assert 'force_retranscribe="${FORCE_RETRANSCRIBE}"' in workflow
+
+
+def test_queue_completion_reports_skipped_failures(monkeypatch) -> None:
+    import importlib.util
+    import sys
+    from types import ModuleType
+
+    root = Path(__file__).resolve().parents[1]
+    scripts = root / "scripts"
+    monkeypatch.syspath_prepend(str(scripts))
+
+    faster_whisper = ModuleType("faster_whisper")
+    faster_whisper.WhisperModel = object
+    monkeypatch.setitem(sys.modules, "faster_whisper", faster_whisper)
+
+    spec = importlib.util.spec_from_file_location(
+        "transcribe_youtube_channel_under_test",
+        scripts / "transcribe_youtube_channel.py",
+    )
+    pipeline = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pipeline)
+    monkeypatch.setattr(pipeline, "is_item_completed", lambda item: item["id"] == "completed")
+
+    status, note = pipeline.queue_completion_state(
+        [{"id": "failed"}, {"id": "completed"}],
+        done={"completed"},
+        failed={"failed", "completed"},
+    )
+
+    assert status == "finished_with_errors"
+    assert note == "1 failed item(s) remain; retry with force_retranscribe"
 
 
 def test_cookie_normalizer_converts_browser_json(tmp_path) -> None:

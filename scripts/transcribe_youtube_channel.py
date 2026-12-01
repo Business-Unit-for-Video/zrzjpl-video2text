@@ -422,6 +422,20 @@ def has_more_pending(queue: List[Dict], done: set, failed: set) -> bool:
     return find_next_item(queue, done, failed) is not None
 
 
+def queue_completion_state(queue: List[Dict], done: set, failed: set) -> tuple[str, str]:
+    unresolved_failures = sum(
+        1
+        for item in queue
+        if item["id"] in failed and item["id"] not in done and not is_item_completed(item)
+    )
+    if unresolved_failures:
+        return (
+            "finished_with_errors",
+            f"{unresolved_failures} failed item(s) remain; retry with force_retranscribe",
+        )
+    return "finished", "all items completed"
+
+
 def download_audio(video_url: str, video_id: str) -> Path:
     raw_url = video_url
     video_url = clean_url(video_url)
@@ -550,9 +564,10 @@ def main():
 
     next_item = find_next_item(queue, done, failed)
     if not next_item:
-        save_progress("finished", note="all items completed", queue_total=len(queue), queue_index=len(queue))
+        status, note = queue_completion_state(queue, done, failed)
+        save_progress(status, note=note, queue_total=len(queue), queue_index=len(queue))
         git_commit_and_push(f"youtube: finished {DESTINATION}")
-        log("[info] all items completed")
+        log(f"[info] {note}")
         return
 
     model = load_model()
