@@ -341,6 +341,8 @@ def build_item_from_entry(entry: Dict, tab: str) -> Optional[Dict]:
         "tab": tab,
         "duration": entry.get("duration"),
         "availability": entry.get("availability"),
+        "live_status": entry.get("live_status"),
+        "release_timestamp": entry.get("release_timestamp"),
     }
 
 
@@ -352,6 +354,19 @@ def is_members_only(item: Dict) -> bool:
     return bool(MEMBERSHIP_TITLE_RE.search(str(item.get("title") or "")))
 
 
+def is_upcoming(item: Dict) -> bool:
+    live_status = str(item.get("live_status") or "").strip().lower()
+    availability = str(item.get("availability") or "").strip().lower()
+    if live_status in {"upcoming", "is_upcoming"} or availability == "upcoming":
+        return True
+
+    release_timestamp = item.get("release_timestamp")
+    try:
+        return float(release_timestamp) > time.time()
+    except (TypeError, ValueError):
+        return False
+
+
 def extract_queue_from_channel() -> List[Dict]:
     base = normalize_channel_url(CHANNEL_URL)
 
@@ -361,12 +376,17 @@ def extract_queue_from_channel() -> List[Dict]:
 
     queue = []
     excluded_members = 0
+    excluded_upcoming = 0
     seen = set()
 
     for tab, entries in [("videos", videos_entries), ("streams", streams_entries)]:
         for entry in entries:
             item = build_item_from_entry(entry, tab)
             if not item:
+                continue
+            if is_upcoming(item):
+                excluded_upcoming += 1
+                clear_failed(item["id"])
                 continue
             if not INCLUDE_MEMBERS and is_members_only(item):
                 excluded_members += 1
@@ -381,6 +401,8 @@ def extract_queue_from_channel() -> List[Dict]:
 
     if excluded_members:
         log(f"[info] excluded membership-only entries: {excluded_members}")
+    if excluded_upcoming:
+        log(f"[info] deferred upcoming videos: {excluded_upcoming}")
     return queue
 
 

@@ -19,6 +19,7 @@ def test_default_channel_is_zrzjpl() -> None:
 def test_queue_completion_reports_skipped_failures(monkeypatch) -> None:
     import importlib.util
     import sys
+    import time
     from types import ModuleType
 
     root = Path(__file__).resolve().parents[1]
@@ -45,6 +46,9 @@ def test_queue_completion_reports_skipped_failures(monkeypatch) -> None:
 
     assert status == "finished_with_errors"
     assert note == "1 failed item(s) remain; retry with force_retranscribe"
+    assert pipeline.is_upcoming({"live_status": "is_upcoming"})
+    assert pipeline.is_upcoming({"release_timestamp": time.time() + 60})
+    assert not pipeline.is_upcoming({"release_timestamp": time.time() - 60})
 
 
 def test_cookie_normalizer_converts_browser_json(tmp_path) -> None:

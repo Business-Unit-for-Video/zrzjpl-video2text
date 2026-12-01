@@ -58,6 +58,8 @@ Run **转写 YouTube 频道** manually from Actions to override the channel, out
 
 When retrying failed items, enable `force_retranscribe`; successful runs carry that setting through the continuation chain, while a failed retry stops the chain. If the queue has no pending work but still contains failed videos, progress is recorded as `finished_with_errors` rather than `finished`.
 
+Scheduled premieres are deferred until their release time so they cannot block retries of available videos.
+
 The current repository secret must contain a readable YouTube cookie export: a Netscape `cookies.txt`, a browser JSON export, JSON Lines, or a standard `Cookie:` request header containing YouTube cookies. An arbitrary token/string cannot authenticate yt-dlp; replace the secret with an export from the same signed-in YouTube account before retrying.
 
 The source channel and any downloaded media must be used only where you have the necessary authorization or other lawful basis.
