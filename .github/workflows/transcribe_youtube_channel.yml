@@ -34,7 +34,7 @@ on:
         default: false
         type: boolean
   schedule:
-    - cron: "20 */8 * * *"
+    - cron: "20 1-23/8 * * *"
 
 permissions:
   contents: write
