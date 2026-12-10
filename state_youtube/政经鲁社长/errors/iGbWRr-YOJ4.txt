@@ -1,0 +1,6 @@
+video_id: iGbWRr-YOJ4
+title: 习近平为什么选择张国清担任上海市委书记？张国清如何建立起与习近平的信任关系；黄奇帆究竟为何落马；张国清会如何施政，对上海会有什么影响；为什么说张更成熟：张国清在辽宁vs陆昊在黑龙江；
+url: https://www.youtube.com/watch?v=iGbWRr-YOJ4
+tab: videos
+time: 2026-12-10 00:14:20
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/iGbWRr-YOJ4.%(ext)s', 'https://www.youtube.com/watch?v=iGbWRr-YOJ4'])
