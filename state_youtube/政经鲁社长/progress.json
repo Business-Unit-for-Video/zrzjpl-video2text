@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/5jJEs3LwYbc.%(ext)s', 'https://www.youtube.com/watch?v=5jJEs3LwYbc'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/7IhKi8pcH-4.%(ext)s', 'https://www.youtube.com/watch?v=7IhKi8pcH-4'])",
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
   "queue_total": 165,
-  "queue_index": 2,
-  "updated_at": 1796916562,
-  "updated_at_readable": "2026-12-10 15:29:22",
-  "current_video_id": "5jJEs3LwYbc",
-  "current_title": "黄乐背后还有哪些男人？黄乐和黄仁勋是如何建立关系的？她如何与阿里爸爸建立联系？太子集团在芯片转运中扮演什么角色？｜沈国军｜马云｜康伟｜王佶｜陈志｜胡小伟｜",
-  "current_url": "https://www.youtube.com/watch?v=5jJEs3LwYbc",
-  "current_tab": "videos"
+  "queue_index": 94,
+  "updated_at": 1796978203,
+  "updated_at_readable": "2026-12-11 08:36:43",
+  "current_video_id": "7IhKi8pcH-4",
+  "current_title": "习近平为什么选择张国清担任上海市委书记？张国清如何建立起与习近平的信任关系；黄奇帆究竟为何落马；张国清会如何施政，对上海会有什么影响；为什么说张更成熟：张国清在辽宁vs陆昊在黑龙江；",
+  "current_url": "https://www.youtube.com/watch?v=7IhKi8pcH-4",
+  "current_tab": "streams"
 }
