@@ -1,0 +1,6 @@
+video_id: ADBUq4J8fYA
+title: 第一期 DI财经相对论（每周财经沙龙）:美国非农就业负增长的信号；openai营收不及预期对ai产业的影响；量子计算对比特币构成多大威胁；比特币的价格分析框架；关于黄金价格的争论；黄仁勋会不会二次离职
+url: https://www.youtube.com/watch?v=ADBUq4J8fYA
+tab: streams
+time: 2026-12-12 02:38:48
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/ADBUq4J8fYA.%(ext)s', 'https://www.youtube.com/watch?v=ADBUq4J8fYA'])
