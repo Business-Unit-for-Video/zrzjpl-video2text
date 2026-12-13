@@ -1,0 +1,6 @@
+video_id: fSCrLx0qzv4
+title: 让习近平震怒的北京公共情妇案如何干掉十几名局级干部；轰动大上海的政治骗子案件如何影响陈吉宁；陈希是如何左右二十大布局的？清华系和浙江系的派系斗争｜李干杰｜石泰峰｜胡锦涛｜蔡奇｜吴邦国｜李强｜习近平｜
+url: https://www.youtube.com/watch?v=fSCrLx0qzv4
+tab: videos
+time: 2026-12-13 01:21:03
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/fSCrLx0qzv4.%(ext)s', 'https://www.youtube.com/watch?v=fSCrLx0qzv4'])
