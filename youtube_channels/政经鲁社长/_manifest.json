@@ -2,7 +2,7 @@
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
-  "generated_at": "2026-12-13 01:20:48",
+  "generated_at": "2026-12-14 01:08:05",
   "items": [
     {
       "id": "fSCrLx0qzv4",
@@ -942,6 +942,16 @@
       "duration": 1444,
       "availability": null,
       "live_status": null,
+      "release_timestamp": null
+    },
+    {
+      "id": "KnucrksJ3Fs",
+      "title": "如何用五个字评价中央经济工作会议？如何看待达里奥的周期理论？国际原油价格的极简分析框架；新云厂商的债务风险会不会蔓延？黄金到底到没到买点？什么是适合大多数普通人的投资方法？上海南京的房价如何？",
+      "url": "https://www.youtube.com/watch?v=KnucrksJ3Fs",
+      "tab": "streams",
+      "duration": 8611,
+      "availability": null,
+      "live_status": "was_live",
       "release_timestamp": null
     },
     {

@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/fSCrLx0qzv4.%(ext)s', 'https://www.youtube.com/watch?v=fSCrLx0qzv4'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/KnucrksJ3Fs.%(ext)s', 'https://www.youtube.com/watch?v=KnucrksJ3Fs'])",
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
-  "queue_total": 166,
-  "queue_index": 1,
-  "updated_at": 1797124863,
-  "updated_at_readable": "2026-12-13 01:21:03",
-  "current_video_id": "fSCrLx0qzv4",
-  "current_title": "让习近平震怒的北京公共情妇案如何干掉十几名局级干部；轰动大上海的政治骗子案件如何影响陈吉宁；陈希是如何左右二十大布局的？清华系和浙江系的派系斗争｜李干杰｜石泰峰｜胡锦涛｜蔡奇｜吴邦国｜李强｜习近平｜",
-  "current_url": "https://www.youtube.com/watch?v=fSCrLx0qzv4",
-  "current_tab": "videos"
+  "queue_total": 167,
+  "queue_index": 95,
+  "updated_at": 1797210504,
+  "updated_at_readable": "2026-12-14 01:08:24",
+  "current_video_id": "KnucrksJ3Fs",
+  "current_title": "如何用五个字评价中央经济工作会议？如何看待达里奥的周期理论？国际原油价格的极简分析框架；新云厂商的债务风险会不会蔓延？黄金到底到没到买点？什么是适合大多数普通人的投资方法？上海南京的房价如何？",
+  "current_url": "https://www.youtube.com/watch?v=KnucrksJ3Fs",
+  "current_tab": "streams"
 }

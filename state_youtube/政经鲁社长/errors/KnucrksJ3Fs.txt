@@ -1,0 +1,6 @@
+video_id: KnucrksJ3Fs
+title: 如何用五个字评价中央经济工作会议？如何看待达里奥的周期理论？国际原油价格的极简分析框架；新云厂商的债务风险会不会蔓延？黄金到底到没到买点？什么是适合大多数普通人的投资方法？上海南京的房价如何？
+url: https://www.youtube.com/watch?v=KnucrksJ3Fs
+tab: streams
+time: 2026-12-14 01:08:24
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/KnucrksJ3Fs.%(ext)s', 'https://www.youtube.com/watch?v=KnucrksJ3Fs'])
