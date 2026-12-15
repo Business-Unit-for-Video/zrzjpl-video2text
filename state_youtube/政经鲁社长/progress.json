@@ -1,15 +1,11 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/政经鲁社长/jfvlu80PICg.%(ext)s', 'https://www.youtube.com/watch?v=jfvlu80PICg'])",
+  "note": "52 failed item(s) remain; retry with force_retranscribe",
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
   "queue_total": 167,
-  "queue_index": 98,
-  "updated_at": 1797263525,
-  "updated_at_readable": "2026-12-14 15:52:05",
-  "current_video_id": "jfvlu80PICg",
-  "current_title": "陈吉宁案件超规格保密措施；红果被限背后的利益博弈；原湖南省委书记沈晓明和秘书的背景；薛健给习近平写公开信的真实意图；他是谁的白手套；为什么说日本地铁杀人主角张雨轩有精神疾病？如何看待日本留学？",
-  "current_url": "https://www.youtube.com/watch?v=jfvlu80PICg",
-  "current_tab": "streams"
+  "queue_index": 167,
+  "updated_at": 1797340956,
+  "updated_at_readable": "2026-12-15 13:22:36"
 }
