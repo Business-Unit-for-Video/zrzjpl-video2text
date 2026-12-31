@@ -1,11 +1,11 @@
 {
-  "status": "finished_with_errors",
-  "note": "52 failed item(s) remain; retry with force_retranscribe",
+  "status": "finished_local",
+  "note": "59 local transcripts completed; 52 previous failures resolved",
   "destination": "政经鲁社长",
   "channel_url": "https://www.youtube.com/@zrzjpl",
   "include_members": false,
-  "queue_total": 167,
-  "queue_index": 167,
-  "updated_at": 1797340956,
-  "updated_at_readable": "2026-12-15 13:22:36"
+  "queue_total": 59,
+  "queue_index": 59,
+  "updated_at": 1798664194,
+  "updated_at_readable": "2026-12-30 20:56:34"
 }
